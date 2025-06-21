@@ -1,1 +1,0 @@
-ChatForYou Wiki home 입니다!
