@@ -6,4 +6,5 @@
 
 
 # 장애보고서
-[250601](https://github.com/SeJonJ/ChatForYou/wiki/250601-%EC%9E%A5%EC%95%A0%EB%B3%B4%EA%B3%A0%EC%84%9C) 
+[250601-장애보고](https://github.com/SeJonJ/ChatForYou/wiki/250601-%EC%9E%A5%EC%95%A0%EB%B3%B4%EA%B3%A0%EC%84%9C) 
+[250921-장애보고](https://github.com/SeJonJ/ChatForYou/wiki/250921-%EC%9E%A5%EC%95%A0%EB%B3%B4%EA%B3%A0)
